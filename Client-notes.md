@@ -1,4 +1,4 @@
-Workflow
+# Workflow
 * User submits reservation request form
   * Use Google API to check if date/time available (do not allow user to submit form if busy)
     * If busy, allow user to be added to waitlist
