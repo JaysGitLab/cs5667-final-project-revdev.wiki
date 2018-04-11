@@ -1,3 +1,5 @@
+Remember to add config files with private data to .gitignore
+
 * app
   * controllers
     * index
