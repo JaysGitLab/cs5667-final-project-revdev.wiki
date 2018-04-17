@@ -8,6 +8,6 @@ Welcome to the cs5667-final-project-revdev wiki!
   * Energized work
   * Weekly cycle
   * Test-first programming (or at least tests written until more comfortable with MEAN)
-  * Incremental design
+  * Incremental design (start with backend and EJS views, then implement Angular front end)
   * Shared code
   * Single code base
