@@ -12,6 +12,3 @@
 # Run the development application
 * In a separate terminal, start MongoDB service
 * Run 'npm start' from the command line in the project root directory
-
-# Run the back end unit tests
-* Run 'NODE_ENV=test npm run test' from the command line in the project root directory
